@@ -1,132 +1,533 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Job Betageri | Performance Marketing Specialist</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Betageri — Performance Marketer</title>
+<meta name="description" content="Performance Marketer with 5.5+ years driving profitable growth across App, SaaS, and D2C — Meta, Google, TikTok, Apple Search Ads.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --black: #141414;
+    --white: #fafaf8;
+    --gray-50: #f5f5f2;
+    --gray-100: #e8e8e4;
+    --gray-300: #b0afa9;
+    --gray-600: #5c5c58;
+    --accent: #1a472a;
+    --accent-light: #e8f0ea;
+    --accent-mid: #2d6a40;
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
+    --border: 1px solid var(--gray-100);
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--white); color: var(--black); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+
+  /* NAV */
+  nav { position: sticky; top: 0; z-index: 100; background: rgba(250,250,248,0.92); backdrop-filter: blur(8px); border-bottom: var(--border); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .nav-logo { font-family: var(--serif); font-size: 18px; letter-spacing: -0.3px; color: var(--black); text-decoration: none; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a { font-size: 13px; color: var(--gray-600); text-decoration: none; letter-spacing: 0.02em; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--black); }
+  .nav-cta { font-size: 13px; font-weight: 500; background: var(--black); color: var(--white); padding: 7px 16px; border-radius: 40px; text-decoration: none; transition: background 0.2s; }
+  .nav-cta:hover { background: var(--accent); }
+
+  /* CERT STRIP */
+  .cert-strip { border-top: var(--border); border-bottom: var(--border); background: var(--gray-50); padding: 0.75rem 2rem; display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+  .cert-label { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gray-300); white-space: nowrap; }
+  .cert-list { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+  .cert-badge { font-size: 12px; color: var(--gray-600); font-weight: 500; }
+
+  /* HERO */
+  .hero { padding: 6rem 2rem 5rem; max-width: 940px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .hero-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-mid); background: var(--accent-light); padding: 4px 12px; border-radius: 40px; margin-bottom: 1.25rem; }
+  .hero-tag::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-mid); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.4; } }
+  h1 { font-family: var(--serif); font-size: clamp(2.6rem, 4.5vw, 3.6rem); line-height: 1.08; letter-spacing: -1px; color: var(--black); margin-bottom: 1.25rem; }
+  h1 em { font-style: italic; color: var(--accent-mid); }
+  .hero-sub { font-size: 15px; color: var(--gray-600); line-height: 1.7; margin-bottom: 2rem; }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-primary { background: var(--black); color: var(--white); padding: 10px 22px; border-radius: 40px; font-size: 14px; font-weight: 500; text-decoration: none; transition: background 0.2s; }
+  .btn-primary:hover { background: var(--accent); }
+  .btn-outline { border: 1px solid var(--gray-300); color: var(--black); padding: 10px 22px; border-radius: 40px; font-size: 14px; font-weight: 500; text-decoration: none; transition: border-color 0.2s; }
+  .btn-outline:hover { border-color: var(--black); }
+
+  /* HERO STATS */
+  .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--gray-100); border: 1px solid var(--gray-100); border-radius: 16px; overflow: hidden; }
+  .stat-cell { background: var(--white); padding: 1.5rem 1.25rem; display: flex; flex-direction: column; gap: 4px; }
+  .stat-num { font-family: var(--serif); font-size: 2.4rem; line-height: 1; color: var(--black); letter-spacing: -1px; }
+  .stat-num span { font-size: 1.5rem; color: var(--accent-mid); }
+  .stat-label { font-size: 12px; color: var(--gray-600); letter-spacing: 0.02em; }
+
+  /* SECTIONS */
+  section { padding: 5rem 2rem; }
+  .section-inner { max-width: 940px; margin: 0 auto; }
+  .section-label { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gray-300); margin-bottom: 2.5rem; display: flex; align-items: center; gap: 10px; }
+  .section-label::after { content: ''; flex: 1; height: 1px; background: var(--gray-100); }
+
+  /* EXPERIENCE */
+  .exp-item { display: grid; grid-template-columns: 200px 1fr; gap: 2rem; padding: 2.5rem 0; border-bottom: var(--border); }
+  .exp-item:first-child { border-top: var(--border); }
+  .exp-company { font-weight: 600; font-size: 14px; }
+  .exp-period { font-size: 12px; color: var(--gray-300); margin-top: 3px; }
+  .exp-location { font-size: 12px; color: var(--gray-300); margin-top: 2px; }
+  .exp-role { font-family: var(--serif); font-size: 1.35rem; letter-spacing: -0.3px; margin-bottom: 0.75rem; }
+  .exp-summary { font-size: 14px; color: var(--gray-600); margin-bottom: 1rem; line-height: 1.65; }
+  .metrics-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1rem; }
+  .metric-pill { font-size: 12px; font-weight: 600; background: var(--gray-50); border: 1px solid var(--gray-100); color: var(--black); padding: 5px 12px; border-radius: 40px; }
+  .metric-pill.green { background: var(--accent-light); border-color: #b8d4be; color: var(--accent); }
+  .exp-bullets { list-style: none; }
+  .exp-bullets li { font-size: 13.5px; color: var(--gray-600); padding: 4px 0 4px 16px; position: relative; line-height: 1.6; }
+  .exp-bullets li::before { content: '—'; position: absolute; left: 0; color: var(--gray-300); }
+
+  /* WINS */
+  .wins-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .win-card { border: var(--border); border-radius: 16px; padding: 1.5rem; position: relative; overflow: hidden; transition: border-color 0.2s; }
+  .win-card:hover { border-color: var(--gray-300); }
+  .win-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); }
+  .win-num { font-family: var(--serif); font-size: 2.5rem; letter-spacing: -1px; color: var(--black); line-height: 1; }
+  .win-num sup { font-size: 1.2rem; color: var(--accent-mid); }
+  .win-title { font-weight: 600; font-size: 13px; margin: 8px 0 4px; }
+  .win-ctx { font-size: 13px; color: var(--gray-600); line-height: 1.55; }
+
+  /* CHANNELS */
+  .channels-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--gray-100); border: 1px solid var(--gray-100); border-radius: 16px; overflow: hidden; }
+  .channel-card { background: var(--white); padding: 1.5rem; }
+  .channel-name { font-weight: 600; font-size: 14px; margin-bottom: 0.5rem; }
+  .channel-desc { font-size: 13px; color: var(--gray-600); line-height: 1.55; }
+  .channel-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 0.75rem; }
+  .channel-tag { font-size: 11px; color: var(--gray-600); background: var(--gray-50); padding: 3px 9px; border-radius: 20px; border: 1px solid var(--gray-100); }
+
+  /* FREELANCE */
+  .freelance-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .fl-card { border: var(--border); border-radius: 16px; padding: 1.5rem; transition: border-color 0.2s; }
+  .fl-card:hover { border-color: var(--gray-300); }
+  .fl-client { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-300); margin-bottom: 6px; }
+  .fl-title { font-family: var(--serif); font-size: 1.1rem; margin-bottom: 8px; }
+  .fl-desc { font-size: 13px; color: var(--gray-600); line-height: 1.6; }
+
+  /* TOOLS */
+  .tools-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+  .tool-tag { font-size: 13px; color: var(--gray-600); border: 1px solid var(--gray-100); background: var(--white); padding: 7px 16px; border-radius: 40px; transition: border-color 0.2s, color 0.2s; }
+  .tool-tag:hover { border-color: var(--gray-300); color: var(--black); }
+
+  /* AWARDS */
+  .awards-list { display: flex; flex-direction: column; }
+  .award-item { display: flex; align-items: flex-start; gap: 1.5rem; padding: 1.25rem 0; border-bottom: var(--border); }
+  .award-item:first-child { border-top: var(--border); }
+  .award-icon { width: 36px; height: 36px; border-radius: 8px; background: var(--accent-light); display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; margin-top: 2px; }
+  .award-title { font-weight: 600; font-size: 14px; }
+  .award-desc { font-size: 13px; color: var(--gray-600); margin-top: 3px; }
+
+  /* CONTACT */
+  .contact-section { background: var(--black); color: var(--white); text-align: center; padding: 5rem 2rem; }
+  .contact-section h2 { font-family: var(--serif); font-size: 2.5rem; letter-spacing: -0.5px; margin-bottom: 0.75rem; }
+  .contact-section p { color: var(--gray-300); font-size: 15px; margin-bottom: 2rem; line-height: 1.7; }
+  .contact-links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .contact-link { padding: 11px 24px; border-radius: 40px; font-size: 14px; font-weight: 500; text-decoration: none; transition: all 0.2s; }
+  .contact-link.email { background: var(--white); color: var(--black); }
+  .contact-link.email:hover { background: var(--accent-light); }
+  .contact-link.linkedin { border: 1px solid rgba(255,255,255,0.2); color: var(--white); }
+  .contact-link.linkedin:hover { border-color: rgba(255,255,255,0.5); }
+
+  /* FOOTER */
+  footer { border-top: var(--border); padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--gray-300); flex-wrap: wrap; gap: 8px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; gap: 2.5rem; padding: 3rem 1.25rem; }
+    .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
+    .exp-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+    .exp-period::before { content: '·'; margin-right: 8px; }
+    .wins-grid, .freelance-grid { grid-template-columns: 1fr; }
+    .channels-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    section { padding: 3rem 1.25rem; }
+  }
+</style>
 </head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased">
+<body>
 
-    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
-        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
-            <div>
-                <h1 class="text-2xl font-bold tracking-tight text-white">Job Betageri</h1>
-                <p class="text-emerald-400 font-medium text-sm">Performance Marketer (5.5+ Years Exp)</p>
-            </div>
-            <div class="flex flex-wrap items-center gap-4 text-sm text-slate-300">
-                <a href="mailto:job.e.betageri@gmail.com" class="hover:text-emerald-400 transition-colors flex items-center gap-2">
-                    <i class="fas fa-envelope text-emerald-400"></i> job.e.betageri@gmail.com
-                </a>
-                <a href="tel:9538005717" class="hover:text-emerald-400 transition-colors flex items-center gap-2">
-                    <i class="fas fa-phone text-emerald-400"></i> +91 9538005717
-                </a>
-            </div>
+<nav>
+  <a class="nav-logo" href="#">Job Betageri</a>
+  <ul class="nav-links">
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#wins">Results</a></li>
+    <li><a href="#channels">Channels</a></li>
+    <li><a href="#projects">Projects</a></li>
+  </ul>
+  <a class="nav-cta" href="mailto:job.e.betageri@gmail.com">Hire me</a>
+</nav>
+
+<div class="cert-strip">
+  <span class="cert-label">Certified</span>
+  <div class="cert-list">
+    <span class="cert-badge">✓ Google Ads</span>
+    <span class="cert-badge">✓ Google App Ads</span>
+    <span class="cert-badge">✓ Google Measurement</span>
+    <span class="cert-badge">✓ Advanced Facebook Ads</span>
+    <span class="cert-badge">MBA — E-Commerce & Digital Marketing, Jain University</span>
+  </div>
+</div>
+
+<div class="hero">
+  <div>
+    <div class="hero-tag">Open to opportunities · Bengaluru</div>
+    <h1>Paid media that <em>pays back.</em></h1>
+    <p class="hero-sub">5.5+ years driving profitable growth across App, SaaS, and D2C businesses. I build acquisition engines — full-funnel, multi-channel, ROI-obsessed — across Indian and international markets.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="mailto:job.e.betageri@gmail.com">Get in touch</a>
+      <a class="btn-outline" href="#experience">See my work</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-cell">
+      <div class="stat-num">5<span>M+</span></div>
+      <div class="stat-label">App users scaled from 1K (Ninja Kisan)</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">3.3<span>x</span></div>
+      <div class="stat-label">ROAS on Ninja Kirana via UAC + CTWA</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">70<span>%</span></div>
+      <div class="stat-label">M0 conversion lift via AI creative testing</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">40<span>%</span></div>
+      <div class="stat-label">CAC reduction through funnel A/B testing</div>
+    </div>
+  </div>
+</div>
+
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-label">Experience</div>
+
+    <div class="exp-item">
+      <div class="exp-meta">
+        <div class="exp-company">Vyapar</div>
+        <div class="exp-period">Jul 2025 – May 2026</div>
+        <div class="exp-location">Bengaluru</div>
+      </div>
+      <div>
+        <div class="exp-role">Manager, Performance Marketing</div>
+        <p class="exp-summary">Owned end-to-end GCC performance marketing across UAE and emerging markets — strategy, execution, attribution, and reporting.</p>
+        <div class="metrics-row">
+          <span class="metric-pill green">20%+ MoM Revenue Growth</span>
+          <span class="metric-pill green">30% M0 ROI</span>
+          <span class="metric-pill green">70% M0 ROI — TikTok & ASA</span>
+          <span class="metric-pill">25% CPL Reduction</span>
+          <span class="metric-pill">21% Lead CVR Lift</span>
+          <span class="metric-pill">Profitable by M5</span>
         </div>
-    </header>
+        <ul class="exp-bullets">
+          <li>Full-funnel optimisation across leads → logins → demos → conversions; scaled to profitability by month 5</li>
+          <li>Launched Apple Search Ads and TikTok Ads from zero — hit 70% M0 ROI and profitability within 3 months</li>
+          <li>AI-led creative experimentation boosted M0 conversion rates by 70% and cut CPL by 25% simultaneously</li>
+          <li>Data-driven A/B testing on landing pages and creative themes improved lead conversion rate by 21%</li>
+          <li>Automated reporting workflows, improving operational efficiency by 50%</li>
+          <li>Cross-functional stakeholder reporting — weekly and monthly reviews with product, data, tech, and growth teams</li>
+        </ul>
+      </div>
+    </div>
 
-    <main class="max-w-5xl mx-auto px-4 py-12 space-y-16">
+    <div class="exp-item">
+      <div class="exp-meta">
+        <div class="exp-company">Ninjacart</div>
+        <div class="exp-period">May 2023 – Jul 2025</div>
+        <div class="exp-location">Bengaluru</div>
+      </div>
+      <div>
+        <div class="exp-role">Associate Manager, Performance Marketing</div>
+        <p class="exp-summary">Scaled two flagship apps and led a ₹1 Crore brand campaign — from zero-to-millions on B2C and high-intent B2B lead gen on LinkedIn.</p>
+        <div class="metrics-row">
+          <span class="metric-pill green">1K → 5M Users</span>
+          <span class="metric-pill green">3.3x ROAS</span>
+          <span class="metric-pill green">43% LTV Retention</span>
+          <span class="metric-pill green">25% Brand Recall Lift</span>
+          <span class="metric-pill">40% CAC Reduction</span>
+          <span class="metric-pill">45% CPI Reduction</span>
+          <span class="metric-pill">20% D0 Uninstall Reduction</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Scaled Ninja Kisan App (Android & iOS) from 1K to 5M users via strategic Facebook and Google App Campaigns</li>
+          <li>Ninja Kirana: scaled to 35K transacting users with 43% LTV retention at 3.3x ROAS — App Ads, CTWA, Google UAC, and Search</li>
+          <li>Managed ₹1 Crore+ brand budget; verified 25% increase in brand recall lift</li>
+          <li>Reduced D0 uninstall rates by 20% and CPI by 45% through rigorous audience and creative A/B testing</li>
+          <li>B2B LinkedIn lead gen funnels improved MQL conversions by 23% and reduced CAC by 14%</li>
+          <li>Promoted to Associate Manager within 2 years based on consistent delivery across both apps</li>
+        </ul>
+      </div>
+    </div>
 
-        <section class="bg-gradient-to-r from-slate-800 to-slate-850 p-6 rounded-2xl border border-slate-700/50 shadow-xl">
-            <h2 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
-                <i class="fas fa-user text-emerald-400"></i> Professional Summary
-            </h2>
-            <p class="text-slate-300 leading-relaxed">
-                Performance Marketer with 5.5+ years of experience driving profitable growth across App, SaaS, and D2C businesses through full-funnel acquisition, conversion optimization, and scalable growth systems across GCC and Indian markets. Experienced in managing multi-channel growth across Meta, Google, TikTok, and Apple Search Ads with a strong focus on ROI, retention, attribution, and AI-led experimentation.
-            </p>
-        </section>
+    <div class="exp-item">
+      <div class="exp-meta">
+        <div class="exp-company">Dukaan</div>
+        <div class="exp-period">Nov 2022 – Mar 2023</div>
+        <div class="exp-location">Bengaluru</div>
+      </div>
+      <div>
+        <div class="exp-role">Performance Marketing</div>
+        <p class="exp-summary">Managed performance across 13 D2C e-commerce clients — rigorous testing culture, strong client retention through consistent delivery.</p>
+        <div class="metrics-row">
+          <span class="metric-pill green">2.7x ROAS Improvement</span>
+          <span class="metric-pill green">87% 3-Month Client Retention</span>
+          <span class="metric-pill">30% CPA Reduction</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Scaled 13 D2C clients; boosted ROAS by 2.7x and cut CPA by 30% through rigorous A/B testing</li>
+          <li>Secured 87% 3-month client retention by consistently exceeding performance targets</li>
+        </ul>
+      </div>
+    </div>
 
-        <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 text-center">
-                <p class="text-3xl font-extrabold text-emerald-400">20%+</p>
-                <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider">MoM Revenue Growth (GCC)</p>
-            </div>
-            <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 text-center">
-                <p class="text-3xl font-extrabold text-emerald-400">5M+</p>
-                <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider">App Users Scaled</p>
-            </div>
-            <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 text-center">
-                <p class="text-3xl font-extrabold text-emerald-400">-40%</p>
-                <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider">CAC Reduction</p>
-            </div>
-            <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 text-center">
-                <p class="text-3xl font-extrabold text-emerald-400">4.2x</p>
-                <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider">E-Commerce ROAS</p>
-            </div>
-        </section>
+    <div class="exp-item">
+      <div class="exp-meta">
+        <div class="exp-company">Valueleaf</div>
+        <div class="exp-period">Jun 2021 – Nov 2022</div>
+        <div class="exp-location">Bengaluru</div>
+      </div>
+      <div>
+        <div class="exp-role">Performance Marketing Jr. Strategist</div>
+        <p class="exp-summary">Oversaw 4 key accounts across BFSI, Gaming, RMG, and App Promotion verticals — ₹3 Crores/quarter budget across 5+ ad platforms.</p>
+        <div class="metrics-row">
+          <span class="metric-pill green">25% User Acquisition Uplift</span>
+          <span class="metric-pill green">20–25% Profit Margins</span>
+          <span class="metric-pill">5+ Platforms</span>
+          <span class="metric-pill">₹3Cr/Quarter Managed</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Planned, executed, and scaled native, pop-under, and push notification campaigns across Taboola, PropellerAds, Adsterra, and Snapchat Ads</li>
+          <li>Achieved 20–25% profit margins by setting precise KPIs and optimising campaigns toward client revenue goals</li>
+          <li>25% increase in user acquisition over 18 months across managed accounts</li>
+        </ul>
+      </div>
+    </div>
 
-        <section class="space-y-8">
-            <h2 class="text-2xl font-bold text-white border-b border-slate-800 pb-2 flex items-center gap-2">
-                <i class="fas fa-briefcase text-emerald-400"></i> Professional Experience
-            </h2>
+    <div class="exp-item">
+      <div class="exp-meta">
+        <div class="exp-company">Neo Roots Design</div>
+        <div class="exp-period">Dec 2020 – Jun 2021</div>
+        <div class="exp-location">Bengaluru</div>
+      </div>
+      <div>
+        <div class="exp-role">Performance Marketer</div>
+        <p class="exp-summary">Luxury D2C performance marketing — high-ticket lead generation and landing page conversion optimisation for HNI audiences.</p>
+        <div class="metrics-row">
+          <span class="metric-pill green">5x ROAS</span>
+          <span class="metric-pill green">21% Conversion Rate</span>
+          <span class="metric-pill green">23% Repeat Order Increase</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Designed high-intent landing pages for luxury products achieving 21% CVR and 5x ROAS</li>
+          <li>Built and executed lead gen campaigns targeting HNI audiences, improving lead quality and sales pipeline efficiency</li>
+          <li>Drove 23% increase in repeat orders via strategic retargeting campaigns</li>
+        </ul>
+      </div>
+    </div>
 
-            <div class="relative pl-6 border-l-2 border-emerald-500/30 space-y-3">
-                <div class="absolute w-3 h-3 bg-emerald-400 rounded-full -left-[7px] top-1.5"></div>
-                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1">
-                    <div>
-                        <h3 class="text-lg font-bold text-white">Manager - Performance Marketing</h3>
-                        <p class="text-slate-400 text-sm">Vyapar | B2B SaaS Acquisition in the Gulf</p>
-                    </div>
-                    <span class="text-xs font-semibold bg-emerald-500/10 text-emerald-400 px-2.5 py-1 rounded-full self-start">
-                        July 2025 – May 2026
-                    </span>
-                </div>
-                <ul class="list-disc list-outside pl-4 text-slate-300 space-y-2 text-sm">
-                    <li>Owned the GCC performance marketing vertical end-to-end, driving 20%+ MoM revenue growth.</li>
-                    <li>Analyzed full-funnel performance across leads, logins, demos, and conversions.</li>
-                    <li>Improved campaign efficiency to achieve 30% M0 ROI and scaled to profitability by M5.</li>
-                    <li>Launched and scaled Apple Search Ads and TikTok Ads as new acquisition channels, achieving 70% M0 ROI.</li>
-                    <li>Tested and scaled AI-generated creatives, improving M0 conversion rates by 70% while reducing CPL by 25%.</li>
-                </ul>
-            </div>
+  </div>
+</section>
 
-            <div class="relative pl-6 border-l-2 border-emerald-500/30 space-y-3">
-                <div class="absolute w-3 h-3 bg-emerald-400 rounded-full -left-[7px] top-1.5"></div>
-                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1">
-                    <div>
-                        <h3 class="text-lg font-bold text-white">Associate Manager - Performance Marketing</h3>
-                        <p class="text-slate-400 text-sm">Ninjacart | App Marketing, LinkedIn, Web, & Brand</p>
-                    </div>
-                    <span class="text-xs font-semibold bg-emerald-500/10 text-emerald-400 px-2.5 py-1 rounded-full self-start">
-                        May 2023 – July 2025
-                    </span>
-                </div>
-                <ul class="list-disc list-outside pl-4 text-slate-300 space-y-2 text-sm">
-                    <li>Grew engagement & educational apps (Android & iOS) from 1K users to 5M users using Facebook and Google App Campaigns.</li>
-                    <li>Reduced CAC by 40% and D0 uninstall rates by 20%.</li>
-                    <li>Ran A/B tests on themes and creatives, reducing CPI by 45%.</li>
-                </ul>
-            </div>
-        </section>
+<section id="wins" style="background: var(--gray-50);">
+  <div class="section-inner">
+    <div class="section-label">Numbers that matter</div>
+    <div class="wins-grid">
+      <div class="win-card">
+        <div class="win-num">5<sup>M+</sup></div>
+        <div class="win-title">App installs at scale</div>
+        <div class="win-ctx">Grew Ninja Kisan from 1,000 to 5 million users on Android & iOS through Meta and Google App Campaigns. Awarded Marvel Award for hitting 1.5M milestone.</div>
+      </div>
+      <div class="win-card">
+        <div class="win-num">70<sup>%</sup></div>
+        <div class="win-title">Conversion lift via AI creative experiments</div>
+        <div class="win-ctx">AI-led creative scaling at Vyapar drove M0 conversion rates up 70% and cut cost-per-lead by 25% — simultaneously, within the same campaign period.</div>
+      </div>
+      <div class="win-card">
+        <div class="win-num">₹1<sup>Cr</sup></div>
+        <div class="win-title">Brand campaign owned end-to-end</div>
+        <div class="win-ctx">Led a ₹1 Crore brand campaign at Ninjacart resulting in a verified 25% brand recall lift. Recognised with a Marvel Award for "above and beyond" execution.</div>
+      </div>
+      <div class="win-card">
+        <div class="win-num">3<sup>mo</sup></div>
+        <div class="win-title">New channels to profitability</div>
+        <div class="win-ctx">Launched Apple Search Ads and TikTok Ads from scratch for GCC markets — achieved 70% M0 ROI and full profitability within 3 months of launch.</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div>
-                <h2 class="text-xl font-bold text-white border-b border-slate-800 pb-2 mb-4 flex items-center gap-2">
-                    <i class="fas fa-bullseye text-emerald-400"></i> Core Competencies
-                </h2>
-                <div class="flex flex-wrap gap-2">
-                    <span class="bg-slate-800 text-slate-200 px-3 py-1.5 text-xs rounded font-medium border border-slate-700">Google Ads (PMax, Search, App)</span>
-                    <span class="bg-slate-800 text-slate-200 px-3 py-1.5 text-xs rounded font-medium border border-slate-700">Facebook & TikTok Ads</span>
-                    <span class="bg-slate-800 text-slate-200 px-3 py-1.5 text-xs rounded font-medium border border-slate-700">Apple Search Ads</span>
-                </div>
-            </div>
+<section id="channels">
+  <div class="section-inner">
+    <div class="section-label">Channel expertise</div>
+    <div class="channels-grid">
+      <div class="channel-card">
+        <div class="channel-name">Meta Ads</div>
+        <div class="channel-desc">App install campaigns, CTWA, catalog, lead gen, retargeting. Deep experience with CAPI and AI-led creative scaling frameworks.</div>
+        <div class="channel-tags">
+          <span class="channel-tag">App Install</span>
+          <span class="channel-tag">Lead Gen</span>
+          <span class="channel-tag">CAPI</span>
+          <span class="channel-tag">CTWA</span>
+          <span class="channel-tag">Catalog</span>
+        </div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-name">Google Ads</div>
+        <div class="channel-desc">UAC, Search, PMax, Demand Gen, Shopping — full stack. Strong on Smart Bidding, Enhanced Conversions, and offline conversion tracking.</div>
+        <div class="channel-tags">
+          <span class="channel-tag">UAC</span>
+          <span class="channel-tag">PMax</span>
+          <span class="channel-tag">Search</span>
+          <span class="channel-tag">Demand Gen</span>
+          <span class="channel-tag">Shopping</span>
+        </div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-name">Apple Search Ads</div>
+        <div class="channel-desc">Launched and scaled ASA for GCC markets at Vyapar — zero to profitable within 3 months. Keyword strategy and bid optimisation focus.</div>
+        <div class="channel-tags">
+          <span class="channel-tag">GCC Markets</span>
+          <span class="channel-tag">App Growth</span>
+          <span class="channel-tag">Keyword Strategy</span>
+        </div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-name">TikTok Ads</div>
+        <div class="channel-desc">Launched and scaled TikTok for GCC — creative-first testing approach delivering 70% M0 ROI within the first 3 months.</div>
+        <div class="channel-tags">
+          <span class="channel-tag">GCC</span>
+          <span class="channel-tag">Creative Testing</span>
+          <span class="channel-tag">App Installs</span>
+        </div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-name">LinkedIn Ads</div>
+        <div class="channel-desc">High-intent B2B lead gen funnels for supply chain and SaaS — improved MQL CVR by 23% and reduced B2B CAC by 14%.</div>
+        <div class="channel-tags">
+          <span class="channel-tag">B2B Lead Gen</span>
+          <span class="channel-tag">MQL Funnels</span>
+          <span class="channel-tag">SaaS</span>
+        </div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-name">Analytics & Attribution</div>
+        <div class="channel-desc">AppsFlyer, Branch, GA4, Firebase, GTM, Tableau — can own the full measurement stack from install to revenue.</div>
+        <div class="channel-tags">
+          <span class="channel-tag">AppsFlyer</span>
+          <span class="channel-tag">Branch</span>
+          <span class="channel-tag">GA4</span>
+          <span class="channel-tag">Firebase</span>
+          <span class="channel-tag">GTM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-            <div>
-                <h2 class="text-xl font-bold text-white border-b border-slate-800 pb-2 mb-4 flex items-center gap-2">
-                    <i class="fas fa-tools text-emerald-400"></i> Tool Stack
-                </h2>
-                <div class="flex flex-wrap gap-2">
-                    <span class="bg-slate-800 text-slate-200 px-3 py-1.5 text-xs rounded font-medium border border-slate-700">AppsFlyer, Branch, Firebase, GTM, GA4</span>
-                    <span class="bg-slate-800 text-slate-200 px-3 py-1.5 text-xs rounded font-medium border border-slate-700">Claude, ChatGPT, Gemini</span>
-                </div>
-            </div>
-        </section>
+<section id="projects" style="background: var(--gray-50);">
+  <div class="section-inner">
+    <div class="section-label">Freelance & consulting</div>
+    <div class="freelance-grid">
+      <div class="fl-card">
+        <div class="fl-client">Freelance · D2C</div>
+        <div class="fl-title">Nirmalaya — ₹60L MRR Growth Plan</div>
+        <div class="fl-desc">Built a full Meta campaign structure, CRO recommendations, and financial projections targeting ₹60L MRR for a D2C spiritual products brand.</div>
+      </div>
+      <div class="fl-card">
+        <div class="fl-client">Freelance · B2B SaaS</div>
+        <div class="fl-title">Körber Stellium — Go-to-Market Strategy</div>
+        <div class="fl-desc">Comprehensive performance marketing strategy covering LinkedIn, Google Search, and ABM across North America, India, and the Middle East for a SAP supply chain consulting firm.</div>
+      </div>
+      <div class="fl-card">
+        <div class="fl-client">Competitive Intelligence · GCC</div>
+        <div class="fl-title">Vyapar GCC Ad Intelligence Report</div>
+        <div class="fl-desc">Deep competitive analysis of ad activity across UAE, Qatar, Kuwait, and Bahrain using Meta Ads Library — delivered as a structured Excel report.</div>
+      </div>
+      <div class="fl-card">
+        <div class="fl-client">Competitive Intel · D2C Skincare India</div>
+        <div class="fl-title">Minimalist vs The Derma Co. Analysis</div>
+        <div class="fl-desc">Live Meta Ads Library head-to-head analysis comparing creative strategy, messaging, and targeting approaches between two leading Indian skincare brands.</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <footer class="border-t border-slate-800 pt-8 text-center space-y-4">
-            <p class="text-sm text-slate-400">MBA (E-Commerce & Digital Marketing) - Jain University</p>
-            <p class="text-xs text-slate-600">&copy; 2026 Job Betageri.</p>
-        </footer>
-    </main>
+<section>
+  <div class="section-inner">
+    <div class="section-label">Tools & stack</div>
+    <div class="tools-grid">
+      <span class="tool-tag">Google Ads</span>
+      <span class="tool-tag">Meta Ads Manager</span>
+      <span class="tool-tag">Apple Search Ads</span>
+      <span class="tool-tag">TikTok Ads</span>
+      <span class="tool-tag">LinkedIn Ads</span>
+      <span class="tool-tag">Snapchat Ads</span>
+      <span class="tool-tag">Taboola</span>
+      <span class="tool-tag">PropellerAds</span>
+      <span class="tool-tag">Adsterra</span>
+      <span class="tool-tag">AppsFlyer</span>
+      <span class="tool-tag">Branch</span>
+      <span class="tool-tag">GA4</span>
+      <span class="tool-tag">Firebase</span>
+      <span class="tool-tag">GTM</span>
+      <span class="tool-tag">Tableau</span>
+      <span class="tool-tag">CAPI</span>
+      <span class="tool-tag">Enhanced Conversions</span>
+      <span class="tool-tag">Offline Conversion Tracking</span>
+      <span class="tool-tag">Meta MCP</span>
+      <span class="tool-tag">Claude</span>
+      <span class="tool-tag">ChatGPT</span>
+      <span class="tool-tag">Gemini</span>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--gray-50);">
+  <div class="section-inner">
+    <div class="section-label">Recognition</div>
+    <div class="awards-list">
+      <div class="award-item">
+        <div class="award-icon">⬆</div>
+        <div>
+          <div class="award-title">Promoted to Associate Manager</div>
+          <div class="award-desc">Ninjacart · Within 2 years · Consistent delivery across Ninja Kisan, Ninja Kirana, and a 25% conversion lift in brand campaign ROI</div>
+        </div>
+      </div>
+      <div class="award-item">
+        <div class="award-icon">★</div>
+        <div>
+          <div class="award-title">Marvel Award — Above & Beyond</div>
+          <div class="award-desc">Ninjacart · Recognised for exceptional execution of the ₹1 Crore brand campaign</div>
+        </div>
+      </div>
+      <div class="award-item">
+        <div class="award-icon">★</div>
+        <div>
+          <div class="award-title">Marvel Award — Ninja Kisan</div>
+          <div class="award-desc">Ninjacart · Awarded for successfully completing the 1.5 million app installs milestone</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="contact-section" id="contact">
+  <h2>Let's build something.</h2>
+  <p>Open to Performance Marketing Manager roles in Bengaluru.<br>Well-funded, growth-stage companies preferred.</p>
+  <div class="contact-links">
+    <a class="contact-link email" href="mailto:job.e.betageri@gmail.com">job.e.betageri@gmail.com</a>
+    <a class="contact-link linkedin" href="https://linkedin.com/in/job-betageri/" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+</div>
+
+<footer>
+  <span>Job Betageri · Performance Marketer · Bengaluru</span>
+  <span>+91 95380 05717 · job.e.betageri@gmail.com</span>
+</footer>
+
 </body>
 </html>
